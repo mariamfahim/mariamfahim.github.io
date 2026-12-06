@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mariam Sayed</title>
+  <meta name="description" content="Mariam Sayed – computer science master's student at TU Dresden. User research, websites and projects.">
+  <meta property="og:title" content="Mariam Sayed">
+  <meta property="og:description" content="Computer science master's student at TU Dresden.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3C6E'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23F2B84B' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Pick the page language before anything is drawn, so the page doesn't flicker. */
+    (function () {
+      var lang = null;
+      try { lang = localStorage.getItem('lang'); } catch (e) {}
+      if (lang !== 'en' && lang !== 'de') {
+        lang = (navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+      }
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="de">Zum Inhalt springen</span></a>
+
+  <header class="top">
+    <a class="mark" href="#" aria-label="Mariam Sayed, back to top">MS</a>
+    <nav aria-label="Sections">
+      <a href="#work"><span lang="en">Work</span><span lang="de">Projekte</span></a>
+      <a href="#experience"><span lang="en">Experience</span><span lang="de">Erfahrung</span></a>
+      <a href="#education"><span lang="en">Education</span><span lang="de">Ausbildung</span></a>
+      <a href="#about"><span lang="en">About</span><span lang="de">Über mich</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
+    </nav>
+    <button class="lang-switch" type="button" id="langSwitch">
+      <span lang="en">Deutsch</span><span lang="de">English</span>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>
+          <span class="greet-line"><span id="greet" class="greet" aria-hidden="true">Hello</span>,</span>
+          <span class="sr-only"><span lang="en">Hello,</span><span lang="de">Hallo,</span></span>
+          <span lang="en">I'm Mariam Sayed.</span><span lang="de">ich bin Mariam Sayed.</span>
+        </h1>
+        <p class="lede">
+          <span lang="en">I'm finishing my master's in computer science at TU Dresden, where I study how people use technology. Alongside that, I build and run websites. I graduate in February 2027 and I'm looking for my first full-time role, ideally somewhere people and technology meet. I'm based in Dresden and open to relocating.</span>
+          <span lang="de">Ich schließe gerade meinen Master in Informatik an der TU Dresden ab und beschäftige mich dort damit, wie Menschen Technik nutzen. Nebenbei baue und betreue ich Websites. Mein Abschluss ist im Februar 2027, und ich suche meinen Berufseinstieg, am liebsten dort, wo Menschen und Technik zusammenkommen. Ich wohne in Dresden und bin offen für einen Umzug.</span>
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:mariamfahim13@hotmail.com"><span lang="en">Email me</span><span lang="de">E-Mail schreiben</span></a>
+          <a class="btn" href="cv/Mariam_Sayed_CV_EN.pdf" lang="en" download>Download CV (PDF)</a>
+          <a class="btn" href="cv/Mariam_Sayed_Lebenslauf_DE.pdf" lang="de" download>Lebenslauf herunterladen (PDF)</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="photo.jpg" alt="Portrait of Mariam Sayed" width="640" height="640">
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="stats" aria-label="Highlights">
+      <dl>
+        <div><dt>3</dt><dd><span lang="en">websites I built and run</span><span lang="de">Websites gebaut und betreut</span></dd></div>
+        <div><dt>5</dt><dd><span lang="en">languages I speak</span><span lang="de">Sprachen, die ich spreche</span></dd></div>
+        <div><dt>5+</dt><dd><span lang="en">years working while studying</span><span lang="de">Jahre Arbeit neben dem Studium</span></dd></div>
+        <div><dt>2</dt><dd><span lang="en">computer science degrees, B.Sc. and M.Sc.</span><span lang="de">Informatik-Abschlüsse, B.Sc. und M.Sc.</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section id="work" class="block">
+      <h2><span lang="en">Selected work</span><span lang="de">Ausgewählte Projekte</span></h2>
+
+      <h3 class="group"><span lang="en">Websites I built and run</span><span lang="de">Websites, die ich gebaut habe und betreue</span></h3>
+      <ul class="cards cards-3 sites">
+        <li class="card">
+          <h4><span lang="en">SaxoCell Conference 2026</span><span lang="de">SaxoCell Conference 2026</span></h4>
+          <p class="meta"><span lang="en">Conference website, designed and built over several months</span><span lang="de">Konferenz-Website, über mehrere Monate konzipiert und umgesetzt</span></p>
+          <p><span lang="en">The website for a conference with more than 150 attendees. I also helped set up the event and worked on site on the day.</span><span lang="de">Die Website zu einer Konferenz mit über 150 Teilnehmenden. Außerdem habe ich beim Aufbau geholfen und am Konferenztag vor Ort mitgearbeitet.</span></p>
+          <p class="card-link"><a href="https://saxocell.de/saxocell-conference-2026/" target="_blank" rel="noopener"><span lang="en">Visit the conference website</span><span lang="de">Zur Konferenz-Website</span></a></p>
+        </li>
+        <li class="card">
+          <h4><span lang="en">SaxoCell e.V.</span><span lang="de">SaxoCell e.V.</span></h4>
+          <p class="meta"><span lang="en">Association website, built from scratch in WordPress</span><span lang="de">Vereins-Website, von Grund auf mit WordPress aufgebaut</span></p>
+          <p><span lang="en">I built the whole site on my own, starting from an empty WordPress install.</span><span lang="de">Die komplette Website habe ich eigenständig von Grund auf aufgebaut.</span></p>
+          <p class="card-link"><a href="https://saxocellverein.de/" target="_blank" rel="noopener"><span lang="en">Visit saxocellverein.de</span><span lang="de">Zu saxocellverein.de</span></a></p>
+        </li>
+        <li class="card">
+          <h4><span lang="en">SaxoCell cluster</span><span lang="de">SaxoCell-Cluster</span></h4>
+          <p class="meta"><span lang="en">Main website of a cell and gene therapy research cluster</span><span lang="de">Hauptwebsite eines Forschungsclusters für Zell- und Gentherapie</span></p>
+          <p><span lang="en">I run the site independently and keep it current, including new publications and patents.</span><span lang="de">Ich betreue die Website eigenständig und halte sie aktuell, zum Beispiel mit neuen Publikationen und Patenten.</span></p>
+          <p class="card-link"><a href="https://www.saxocell.de" target="_blank" rel="noopener"><span lang="en">Visit saxocell.de</span><span lang="de">Zu saxocell.de</span></a></p>
+        </li>
+      </ul>
+
+      <h3 class="group"><span lang="en">Research and user studies</span><span lang="de">Forschung und Nutzerstudien</span></h3>
+      <ul class="rows">
+        <li>
+          <details>
+            <summary>
+              <span class="row-title"><span lang="en">Master's thesis: curiosity in AI-generated data stories</span><span lang="de">Masterarbeit: Neugier in KI-generierten Data Stories</span></span>
+              <span class="row-meta"><span lang="en">TU Dresden, in progress, due February 2027</span><span lang="de">TU Dresden, laufend, Abgabe Februar 2027</span></span>
+            </summary>
+            <div class="row-body">
+            <p><span lang="en"><cite>Evoking Curiosity in Agentic LLM-Generated Data Stories</cite>: how stories about data written by AI agents can make readers want to explore further.</span><span lang="de"><cite>Evoking Curiosity in Agentic LLM-Generated Data Stories</cite>: wie von KI-Agenten erzählte Datengeschichten Leserinnen und Leser dazu bringen können, selbst weiterzuforschen.</span></p>
+            </div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="row-title"><span lang="en">Audience response systems in primary school</span><span lang="de">Audience-Response-Systeme in der Grundschule</span></span>
+              <span class="row-meta"><span lang="en">Research project, team of two, 2025</span><span lang="de">Forschungsprojekt im Zweierteam, 2025</span></span>
+            </summary>
+            <div class="row-body">
+            <p><span lang="en">We extended a prototype that lets children report how they feel during class, scaled it from one to five working devices, and ran a study in a real classroom.</span><span lang="de">Wir haben einen Prototyp weiterentwickelt, mit dem Kinder im Unterricht angeben können, wie es ihnen geht, ihn von einem auf fünf funktionsfähige Geräte ausgebaut und eine Studie in einer echten Klasse durchgeführt.</span></p>
+            </div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="row-title"><span lang="en">Gamified learning for the AI coach “Metis”</span><span lang="de">Gamification für den KI-Lerncoach „Metis“</span></span>
+              <span class="row-meta"><span lang="en">Individual project, Vue.js and Vite, 2025</span><span lang="de">Einzelprojekt, Vue.js und Vite, 2025</span></span>
+            </summary>
+            <div class="row-body">
+            <p><span lang="en">I designed and built several game-like approaches for an AI learning coach and tested them with users.</span><span lang="de">Ich habe mehrere spielerische Ansätze für einen KI-basierten Lerncoach entworfen, umgesetzt und mit Nutzerinnen und Nutzern evaluiert.</span></p>
+            </div>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>
+              <span class="row-title"><span lang="en">Bachelor's thesis: first-time VR experiences</span><span lang="de">Bachelorarbeit: erste VR-Erfahrungen</span></span>
+              <span class="row-meta"><span lang="en">TU Dresden, 2023, grade 2.0</span><span lang="de">TU Dresden, 2023, Note 2,0</span></span>
+            </summary>
+            <div class="row-body">
+            <p><span lang="en">An exploratory study of how personality traits shape people's reactions the first time they walk a plank in virtual reality.</span><span lang="de">Eine explorative Studie dazu, wie Persönlichkeitsmerkmale die Reaktionen von Menschen prägen, die zum ersten Mal in VR über eine Planke laufen.</span></p>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="block">
+      <h2><span lang="en">Experience</span><span lang="de">Berufserfahrung</span></h2>
+
+      <h3 class="group"><span lang="en">Tech, web and support</span><span lang="de">Technik, Web und Support</span></h3>
+      <ul class="cards cards-2">
+        <li class="card">
+          <p class="when"><span lang="en">Since 08/2024</span><span lang="de">Seit 08/2024</span></p>
+          <h4><span lang="en">Student research assistant, web and project management</span><span lang="de">Wissenschaftliche Hilfskraft, Web und Projektmanagement</span></h4>
+          <p class="meta"><span lang="en">SaxoCell, Dresden</span><span lang="de">SaxoCell, Dresden</span></p>
+          <ul>
+              <li><span lang="en">Run the cluster website and built the association and conference websites</span><span lang="de">Betreuung der Cluster-Website, Aufbau der Vereins- und Konferenz-Websites</span></li>
+              <li><span lang="en">Build internal web tools when the team needs them</span><span lang="de">Entwicklung interner Web-Tools nach Bedarf</span></li>
+              <li><span lang="en">Support the project management team: newsletter, publications, patents and ad-hoc requests</span><span lang="de">Unterstützung des Projektmanagement-Teams: Newsletter, Publikationen, Patente und Ad-hoc-Anfragen</span></li>
+          </ul>
+        </li>
+        <li class="card">
+          <p class="when"><span lang="en">01/2024 – 06/2024</span><span lang="de">01/2024 – 06/2024</span></p>
+          <h4><span lang="en">Frontend developer</span><span lang="de">Frontend-Entwicklerin</span></h4>
+          <p class="meta"><span lang="en">onexip GmbH, software startup, Dresden</span><span lang="de">onexip GmbH, Software-Start-up, Dresden</span></p>
+          <ul>
+              <li><span lang="en">Built features for business web apps with Angular, Ionic, HTML and CSS</span><span lang="de">Frontend-Funktionen für Geschäftskunden-Webanwendungen mit Angular, Ionic, HTML und CSS</span></li>
+              <li><span lang="en">Turned design mockups into responsive interfaces connected to the backend</span><span lang="de">Umsetzung von Design-Mockups in responsive Oberflächen mit Backend-Anbindung</span></li>
+              <li><span lang="en">Gave technical support to clients for one of the products</span><span lang="de">Technischer Support für Kunden bei einem der Produkte</span></li>
+          </ul>
+        </li>
+        <li class="card">
+          <p class="when"><span lang="en">06/2019 – 09/2019</span><span lang="de">06/2019 – 09/2019</span></p>
+          <h4><span lang="en">Technical support agent</span><span lang="de">Kundenberaterin im technischen Support</span></h4>
+          <p class="meta"><span lang="en">Concentrix, Cairo</span><span lang="de">Concentrix, Kairo</span></p>
+          <ul>
+              <li><span lang="en">Phone and email support for TomTom navigation devices and Parrot drones</span><span lang="de">Support per Telefon und E-Mail für TomTom-Navigationsgeräte und Parrot-Drohnen</span></li>
+          </ul>
+        </li>
+      </ul>
+
+      <h3 class="group"><span lang="en">Sales and service, alongside my studies</span><span lang="de">Verkauf und Service, neben dem Studium</span></h3>
+      <ul class="cards cards-2">
+        <li class="card">
+          <p class="when"><span lang="en">01/2025 – 03/2025</span><span lang="de">01/2025 – 03/2025</span></p>
+          <h4><span lang="en">Sales assistant</span><span lang="de">Verkäuferin</span></h4>
+          <p class="meta"><span lang="en">dm-drogerie markt, Dresden</span><span lang="de">dm-drogerie markt, Dresden</span></p>
+          <ul>
+              <li><span lang="en">Customer advice, sales and service in German</span><span lang="de">Kundenberatung, Verkauf und Service auf Deutsch</span></li>
+          </ul>
+        </li>
+        <li class="card">
+          <p class="when"><span lang="en">06/2024 – 08/2024</span><span lang="de">06/2024 – 08/2024</span></p>
+          <h4><span lang="en">Sales assistant</span><span lang="de">Verkäuferin</span></h4>
+          <p class="meta"><span lang="en">The Body Shop, Dresden</span><span lang="de">The Body Shop, Dresden</span></p>
+          <ul>
+              <li><span lang="en">Customer advice, sales and service in German</span><span lang="de">Kundenberatung, Verkauf und Service auf Deutsch</span></li>
+          </ul>
+        </li>
+        <li class="card">
+          <p class="when"><span lang="en">12/2021 – 11/2023</span><span lang="de">12/2021 – 11/2023</span></p>
+          <h4><span lang="en">Sales assistant</span><span lang="de">Verkäuferin</span></h4>
+          <p class="meta"><span lang="en">LEGO Store, Dresden</span><span lang="de">LEGO Store, Dresden</span></p>
+          <ul>
+              <li><span lang="en">Customer advice and sales for almost two years</span><span lang="de">Kundenberatung und Verkauf über fast zwei Jahre</span></li>
+          </ul>
+        </li>
+        <li class="card">
+          <p class="when"><span lang="en">03/2021 – 11/2021</span><span lang="de">03/2021 – 11/2021</span></p>
+          <h4><span lang="en">Service staff</span><span lang="de">Servicekraft</span></h4>
+          <p class="meta"><span lang="en">Through Zenjob, Dresden</span><span lang="de">Über Zenjob, Dresden</span></p>
+          <ul>
+              <li><span lang="en">Service work alongside my studies</span><span lang="de">Servicetätigkeiten neben dem Studium</span></li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="block">
+      <h2><span lang="en">Education</span><span lang="de">Ausbildung</span></h2>
+      <ul class="cards cards-2">
+        <li class="card">
+          <p class="when">2023 – 2027</p>
+          <h4><span lang="en">M.Sc. Computer Science</span><span lang="de">M.Sc. Informatik</span></h4>
+          <p class="meta"><span lang="en">TU Dresden, graduating February 2027</span><span lang="de">TU Dresden, Abschluss voraussichtlich Februar 2027</span></p>
+        </li>
+        <li class="card">
+          <p class="when">2019 – 2023</p>
+          <h4><span lang="en">B.Sc. Computer Science</span><span lang="de">B.Sc. Informatik</span></h4>
+          <p class="meta"><span lang="en">TU Dresden, studied in German</span><span lang="de">TU Dresden, auf Deutsch studiert</span></p>
+        </li>
+        <li class="card">
+          <p class="when">2018 – 2019</p>
+          <h4><span lang="en">General Engineering, first year</span><span lang="de">General Engineering, erstes Studienjahr</span></h4>
+          <p class="meta"><span lang="en">German University in Cairo</span><span lang="de">German University in Cairo</span></p>
+        </li>
+        <li class="card">
+          <p class="when">2018</p>
+          <h4><span lang="en">IGCSE, British curriculum</span><span lang="de">IGCSE, britisches Schulsystem</span></h4>
+          <p class="meta"><span lang="en">International School of Elite Education, Cairo, with distinction</span><span lang="de">International School of Elite Education, Kairo, mit Auszeichnung</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="block">
+      <h2><span lang="en">Skills and languages</span><span lang="de">Kenntnisse und Sprachen</span></h2>
+      <dl class="skills">
+        <dt><span lang="en">Research</span><span lang="de">Forschung</span></dt>
+        <dd><span lang="en">User studies and evaluation, prototyping, requirements analysis, data analysis</span><span lang="de">Nutzerstudien und Evaluation, Prototyping, Anforderungsanalyse, Datenanalyse</span></dd>
+        <dt><span lang="en">Web and code</span><span lang="de">Web und Code</span></dt>
+        <dd>WordPress, HTML/CSS, JavaScript, Vue.js, Vite, Angular, Ionic, Java, Python, SQL, Git</dd>
+        <dt>Tools</dt>
+        <dd>Figma, Canva, MS Office, LaTeX</dd>
+        <dt><span lang="en">Languages</span><span lang="de">Sprachen</span></dt>
+        <dd>
+          <span lang="en">Arabic (native), English (C2), German (C1, TestDaF), French (B2, DELF), Spanish (A2)</span>
+          <span lang="de">Arabisch (Muttersprache), Englisch (C2), Deutsch (C1, TestDaF), Französisch (B2, DELF), Spanisch (A2)</span>
+        </dd>
+      </dl>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="block about">
+      <h2><span lang="en">About me</span><span lang="de">Über mich</span></h2>
+      <div lang="en">
+        <p>I'm Egyptian and grew up in Cairo. I finished school in the British IGCSE system with distinction, fourth in my year, while taking on a much heavier course load than most of my classmates.</p>
+        <p>In 2019 I moved to Germany to study computer science at TU Dresden. That meant a new country and a degree in a language that wasn't my own. I've since earned my bachelor's and am finishing my master's in German, which is now one of the five languages I speak.</p>
+        <p>I've worked alongside my studies since my second year at university: in shops, in technical support, as a frontend developer and now at a research cluster. Keeping both going for years, and taking both seriously, taught me to stay calm under pressure and plan my time well. I'm ambitious about my career, and I like being the person people can rely on.</p>
+        <p>Outside of work, you'll find me at concerts. I love live music, and I'm a huge Taylor Swift fan. I also love building LEGO, doing puzzles and travelling.</p>
+      </div>
+      <div lang="de">
+        <p>Ich bin Ägypterin und in Kairo aufgewachsen. Die Schule habe ich im britischen IGCSE-System mit Auszeichnung abgeschlossen, als Viertbeste meines Jahrgangs und mit einem deutlich höheren Pensum als die meisten meiner Mitschülerinnen und Mitschüler.</p>
+        <p>2019 bin ich nach Deutschland gezogen, um an der TU Dresden Informatik zu studieren: ein neues Land und ein Studium in einer Sprache, die nicht meine eigene war. Meinen Bachelor habe ich auf Deutsch abgeschlossen, und gerade beende ich meinen Master. Deutsch ist heute eine meiner fünf Sprachen.</p>
+        <p>Seit meinem zweiten Studienjahr arbeite ich neben dem Studium: im Verkauf, im technischen Support, als Frontend-Entwicklerin und heute in einem Forschungscluster. Beides über Jahre parallel und gleich ernst zu nehmen, hat mich gelehrt, unter Druck ruhig zu bleiben und meine Zeit gut zu planen. Ich bin ehrgeizig, was meine berufliche Entwicklung angeht, und man kann sich auf mich verlassen.</p>
+        <p>In meiner Freizeit bin ich am liebsten auf Konzerten. Ich liebe Livemusik und bin ein großer Taylor-Swift-Fan. Außerdem baue ich gern LEGO, puzzle und reise gern.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="block contact">
+      <h2><span lang="en">Get in touch</span><span lang="de">Kontakt</span></h2>
+      <p>
+        <span lang="en">I'm based in Dresden and open to relocating. The easiest way to reach me is by email.</span>
+        <span lang="de">Ich wohne in Dresden und bin offen für einen Umzug. Am einfachsten erreichen Sie mich per E-Mail.</span>
+      </p>
+      <p class="email"><a href="mailto:mariamfahim13@hotmail.com">mariamfahim13@hotmail.com</a></p>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/mariam-sayed-15b264296" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li lang="en"><a href="cv/Mariam_Sayed_CV_EN.pdf" download>CV (PDF)</a></li>
+        <li lang="de"><a href="cv/Mariam_Sayed_Lebenslauf_DE.pdf" download>Lebenslauf (PDF)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Mariam Sayed</p>
+    <p><a href="datenschutz.html"><span lang="en">Privacy</span><span lang="de">Datenschutz</span></a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById('langSwitch');
+      var greet = document.getElementById('greet');
+      var words = [
+        { t: 'Hello', l: 'en' },
+        { t: 'Hallo', l: 'de' },
+        { t: 'مرحبا', l: 'ar' },
+        { t: 'Bonjour', l: 'fr' },
+        { t: 'Hola', l: 'es' }
+      ];
+      var timer = null;
+
+      function show(w) {
+        greet.textContent = w.t;
+        greet.setAttribute('lang', w.l);
+        greet.setAttribute('dir', w.l === 'ar' ? 'rtl' : 'ltr');
+      }
+
+      /* One pass through every language I speak, ending on the page's language. */
+      function playGreeting() {
+        clearTimeout(timer);
+        var lang = root.lang;
+        var home = words.filter(function (w) { return w.l === lang; })[0];
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce) { show(home); return; }
+        var seq = words.filter(function (w) { return w.l !== lang; }).concat([home]);
+        var i = 0;
+        show(seq[0]);
+        greet.classList.add('in');
+        function next() {
+          if (i >= seq.length - 1) return;
+          greet.classList.remove('in');
+          timer = setTimeout(function () {
+            i++;
+            show(seq[i]);
+            greet.classList.add('in');
+            timer = setTimeout(next, 900);
+          }, 260);
+        }
+        timer = setTimeout(next, 900);
+      }
+
+      function setLang(lang) {
+        root.lang = lang;
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+        playGreeting();
+      }
+
+      btn.addEventListener('click', function () {
+        setLang(root.lang === 'de' ? 'en' : 'de');
+      });
+
+      playGreeting();
+    })();
+  </script>
+</body>
+</html>
